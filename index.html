@@ -118,5 +118,31 @@
   </section>
 </main>
 <script>
-function quickSend(text){ document.getElementById('t').value = text; s(); }
+function quickSend(text){
+  document.getElementById('t').value = text;
+  s();
+}
 async function s(){
+  var i = document.getElementById('t');
+  var m = i.value.trim();
+  if(!m) return;
+  var c = document.getElementById('c');
+  var typ = document.getElementById('typ');
+  c.innerHTML += '<div class="msg user">' + m + '</div>';
+  i.value = '';
+  c.scrollTop = c.scrollHeight;
+  typ.style.display = 'block';
+  try {
+    var r = await fetch('/ask?message=' + encodeURIComponent(m));
+    var d = await r.json();
+    typ.style.display = 'none';
+    c.innerHTML += '<div class="msg bot">' + (d.reply || d.error) + '</div>';
+    c.scrollTop = c.scrollHeight;
+  } catch (e) {
+    typ.style.display = 'none';
+    c.innerHTML += '<div class="msg bot">Network error, please try again.</div>';
+  }
+}
+</script>
+</body>
+</html>
