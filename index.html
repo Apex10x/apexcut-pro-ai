@@ -9,7 +9,7 @@
 *{box-sizing:border-box;margin:0;padding:0;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
 body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f7f8fa;color:#1e293b;min-height:100vh;overflow-x:hidden;font-weight:400}
 .nav{background:rgba(255,255,255,.92);backdrop-filter:blur(16px);border-bottom:1px solid rgba(15,23,42,.07);position:sticky;top:0;z-index:20}
-.nav-in{max-width:1200px;margin:0 auto;padding:16px 28px;display:flex;justify-content:space-between;align-items:center}
+.nav-in{max-width:1220px;margin:0 auto;padding:15px 28px;display:flex;justify-content:space-between;align-items:center}
 .brand{display:flex;align-items:center;gap:11px;font-weight:700;font-size:18px;letter-spacing:-.3px;color:#0f172a}
 .logo{width:36px;height:36px;border-radius:10px;background:#1e293b;color:#fbbf24;display:grid;place-items:center;font-weight:700;font-size:17px}
 .brand span{color:#b45309;font-weight:600}
@@ -18,41 +18,43 @@ body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans
 .dot{width:7px;height:7px;border-radius:50%;background:#10b981}
 .dash{padding:7px 14px;border-radius:9px;background:#fff;border:1px solid rgba(15,23,42,.12);color:#334155;font-size:12px;font-weight:500;text-decoration:none;transition:border-color .2s,color .2s}
 .dash:hover{border-color:#b45309;color:#b45309}
-.wrap{max-width:1200px;margin:0 auto;padding:38px 28px;display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:center}
-@media(max-width:960px){.wrap{grid-template-columns:1fr;padding:22px 16px;gap:28px}.nav-in{padding:14px 16px}}
-.eyebrow{display:inline-block;padding:5px 13px;border-radius:99px;background:#fef3c7;border:1px solid #fde68a;color:#92400e;font-size:11px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;margin-bottom:16px}
-.h1{font-size:40px;font-weight:700;line-height:1.15;letter-spacing:-.8px;margin-bottom:14px;color:#0f172a}
-@media(max-width:600px){.h1{font-size:30px}}
+.wrap{max-width:1220px;margin:0 auto;padding:30px 28px;display:grid;grid-template-columns:1.08fr .92fr;gap:40px;align-items:start}
+@media(max-width:960px){.wrap{grid-template-columns:1fr;padding:20px 16px;gap:26px}.nav-in{padding:14px 16px}}
+.eyebrow{display:inline-block;padding:5px 13px;border-radius:99px;background:#fef3c7;border:1px solid #fde68a;color:#92400e;font-size:11px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;margin-bottom:14px}
+.h1{font-size:38px;font-weight:700;line-height:1.15;letter-spacing:-.8px;margin-bottom:12px;color:#0f172a}
+@media(max-width:600px){.h1{font-size:28px}}
 .h1 span{color:#b45309}
-.sub{color:#475569;font-size:15px;line-height:1.65;margin-bottom:26px;max-width:510px;font-weight:400}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:26px}
-.st{background:#fff;border:1px solid rgba(15,23,42,.07);border-radius:14px;padding:15px;box-shadow:0 2px 8px rgba(15,23,42,.02)}
-.st b{font-size:21px;font-weight:700;display:block;color:#0f172a}.st b i{color:#b45309;font-style:normal}.st small{color:#64748b;font-size:12px;font-weight:400}
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sub{color:#475569;font-size:14.5px;line-height:1.6;margin-bottom:20px;max-width:520px;font-weight:400}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:20px}
+.st{background:#fff;border:1px solid rgba(15,23,42,.07);border-radius:12px;padding:13px;box-shadow:0 2px 8px rgba(15,23,42,.02)}
+.st b{font-size:20px;font-weight:700;display:block;color:#0f172a}.st b i{color:#b45309;font-style:normal}.st small{color:#64748b;font-size:11.5px;font-weight:400}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 @media(max-width:560px){.cards{grid-template-columns:1fr}}
-.card{background:#fff;border:1px solid rgba(15,23,42,.08);border-radius:16px;padding:20px;position:relative;cursor:pointer;box-shadow:0 4px 20px rgba(15,23,42,.03);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
-.card:hover{transform:translateY(-3px);border-color:#b45309;box-shadow:0 12px 28px rgba(15,23,42,.07)}
-.rib{position:absolute;top:14px;right:14px;background:#fef3c7;color:#92400e;font-size:10px;font-weight:600;padding:4px 9px;border-radius:99px}
-.ct{font-size:11.5px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:.4px}
-.pr{font-size:28px;font-weight:700;margin:8px 0 6px;color:#0f172a}.pr s{font-size:15px;color:#94a3b8;margin-right:6px;font-weight:400}
-.dl{display:inline-block;background:#ecfdf5;border:1px solid #a7f3d0;color:#047857;font-size:12px;font-weight:500;padding:5px 10px;border-radius:8px}
-.ul{list-style:none;margin-top:12px;font-size:13px;color:#475569;display:flex;flex-direction:column;gap:6px;font-weight:400}
-.box{background:#fff;border:1px solid rgba(15,23,42,.08);border-radius:20px;box-shadow:0 18px 45px rgba(15,23,42,.06);overflow:hidden;display:flex;flex-direction:column}
+.card{background:#fff;border:1px solid rgba(15,23,42,.08);border-radius:15px;padding:16px;position:relative;cursor:pointer;box-shadow:0 4px 16px rgba(15,23,42,.03);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.card:hover{transform:translateY(-2px);border-color:#b45309;box-shadow:0 10px 24px rgba(15,23,42,.07)}
+.rib{position:absolute;top:12px;right:12px;background:#fef3c7;color:#92400e;font-size:10px;font-weight:600;padding:3px 8px;border-radius:99px}
+.ct{font-size:11px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:.3px;padding-right:70px}
+.pr{font-size:25px;font-weight:700;margin:6px 0 5px;color:#0f172a}.pr s{font-size:14px;color:#94a3b8;margin-right:5px;font-weight:400}
+.pr span{font-size:12px;font-weight:400;color:#64748b}
+.dl{display:inline-block;background:#ecfdf5;border:1px solid #a7f3d0;color:#047857;font-size:11.5px;font-weight:500;padding:4px 9px;border-radius:7px}
+.ul{list-style:none;margin-top:10px;font-size:12px;color:#475569;display:flex;flex-direction:column;gap:4px;font-weight:400}
+.fee-note{margin-top:12px;font-size:11.5px;color:#64748b;font-weight:400}
+.box{background:#fff;border:1px solid rgba(15,23,42,.08);border-radius:20px;box-shadow:0 18px 45px rgba(15,23,42,.06);overflow:hidden;display:flex;flex-direction:column;position:sticky;top:84px}
 .chead{padding:16px 20px;background:#fff;border-bottom:1px solid rgba(15,23,42,.06);display:flex;justify-content:space-between;align-items:center}
 .prof{display:flex;align-items:center;gap:12px}
 .av{width:38px;height:38px;border-radius:10px;background:#1e293b;display:grid;place-items:center;font-weight:600;font-size:13px;color:#fbbf24}
 .prof h3{font-size:14.5px;font-weight:600;color:#0f172a}.prof p{font-size:12px;color:#64748b;font-weight:400}
 .slot{background:#fef2f2;border:1px solid #fecaca;color:#b91c1c;font-size:11px;font-weight:500;padding:5px 10px;border-radius:8px}
-.feed{height:380px;overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:12px;background:#f8fafc;scroll-behavior:smooth;overflow-anchor:none}
+.feed{height:400px;overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:12px;background:#f8fafc;scroll-behavior:smooth;overflow-anchor:none}
 .feed::-webkit-scrollbar{width:5px}
 .feed::-webkit-scrollbar-thumb{background:rgba(15,23,42,.14);border-radius:10px}
-.msg{padding:12px 16px;border-radius:15px;max-width:84%;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:.01em;white-space:pre-wrap;word-wrap:break-word;animation:fadeMsg .18s ease-out}
+.msg{padding:12px 16px;border-radius:15px;max-width:85%;font-size:14px;font-weight:400;line-height:1.6;letter-spacing:.01em;white-space:pre-wrap;word-wrap:break-word;animation:fadeMsg .18s ease-out}
 @keyframes fadeMsg{from{opacity:0}to{opacity:1}}
 .bot{background:#fff;color:#334155;align-self:flex-start;border:1px solid rgba(15,23,42,.07);border-bottom-left-radius:4px;box-shadow:0 2px 6px rgba(15,23,42,.02)}
 .user{background:#334155;color:#f8fafc;align-self:flex-end;border-bottom-right-radius:4px;box-shadow:0 4px 12px rgba(51,65,85,.12)}
 .qbar{padding:10px 16px 4px;background:#fff;display:flex;gap:8px;overflow-x:auto;border-top:1px solid rgba(15,23,42,.06)}
 .qbar::-webkit-scrollbar{display:none}
-.qp{padding:6px 13px;border-radius:99px;background:#f1f5f9;border:1px solid rgba(15,23,42,.06);color:#475569;font-size:12px;font-weight:500;white-space:nowrap;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.qp{padding:6px 12px;border-radius:99px;background:#f1f5f9;border:1px solid rgba(15,23,42,.06);color:#475569;font-size:11.5px;font-weight:500;white-space:nowrap;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
 .qp:hover{border-color:#b45309;color:#b45309;background:#fffbeb}
 .inp{padding:12px 16px 16px;background:#fff;display:flex;gap:10px;align-items:center}
 .inp input{flex:1;padding:12px 15px;border-radius:12px;border:1px solid rgba(15,23,42,.12);background:#f8fafc;color:#334155;font-family:inherit;font-size:14px;font-weight:400;outline:none;transition:border-color .15s,background .15s}
@@ -86,20 +88,39 @@ body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans
     </div>
     <div class="cards">
       <div class="card" onclick="qSend('I want to book the 2 Reels bundle for $50')">
-        <span class="rib">SAVE 50%</span>
+        <span class="rib">SAVE $20</span>
         <div class="ct">Viral Shorts / Reels</div>
-        <div class="pr"><s>$50</s>$30</div>
+        <div class="pr"><s>$50</s>$30 <span>/short</span></div>
         <div class="dl">Bundle: 2 Reels for $50</div>
-        <ul class="ul"><li>• Dynamic Captions &amp; B-Rolls</li><li>• Punchy SFX &amp; Viral Pacing</li><li>• Click to Lock Instant Slot</li></ul>
+        <ul class="ul"><li>• Dynamic Captions &amp; B-Rolls</li><li>• Punchy SFX &amp; Viral Pacing</li></ul>
       </div>
       <div class="card" onclick="qSend('I want to book the 2 YouTube Videos bundle for $200')">
-        <span class="rib">MOST POPULAR</span>
+        <span class="rib">SAVE $80</span>
         <div class="ct">YouTube 8–10 Min</div>
-        <div class="pr"><s>$200</s>$120</div>
+        <div class="pr"><s>$200</s>$120 <span>/video</span></div>
         <div class="dl">Bundle: 2 Videos for $200</div>
-        <ul class="ul"><li>• High-Retention 30s Intro Hook</li><li>• Custom Motion Graphics &amp; Color</li><li>• Click to Lock Instant Slot</li></ul>
+        <ul class="ul"><li>• High-Retention 30s Intro Hook</li><li>• Custom Motion Graphics &amp; Color</li></ul>
+      </div>
+      <div class="card" style="background:linear-gradient(135deg,#fffbeb,#ffffff);border-color:#f59e0b" onclick="qSend('I want to book the $1,000/month VIP Plan (12 YouTube Videos)!')">
+        <span class="rib" style="background:#1e293b;color:#fbbf24">SAVE $200</span>
+        <div class="ct">Monthly • 12 Long Videos</div>
+        <div class="pr"><s>$1,200</s>$1,000 <span>/mo</span></div>
+        <div class="dl">12 Videos (8–10m) • Priority 48h</div>
+      </div>
+      <div class="card" style="background:linear-gradient(135deg,#fef3c7,#ffffff);border-color:#d97706" onclick="qSend('I want to book the $1,200/month VIP Scale Max Plan (12 Long Videos + 10 Shorts)!')">
+        <span class="rib" style="background:#b45309;color:#fff">SAVE $200</span>
+        <div class="ct">Monthly • 12 Videos + 10 Shorts</div>
+        <div class="pr"><s>$1,400</s>$1,200 <span>/mo</span></div>
+        <div class="dl">12 Videos (8–10m) + 10 Viral Shorts</div>
+      </div>
+      <div class="card" style="grid-column:1/-1;background:linear-gradient(135deg,#fff7ed,#ffffff);border-color:#c2410c" onclick="qSend('I want to book the $1,600/month VIP Ultra Plan (12 Long Videos 16-20 min + 10 Shorts)!')">
+        <span class="rib" style="background:#0f172a;color:#fbbf24">SAVE $400 • 16–20 MIN</span>
+        <div class="ct">Monthly Flagship • 12 Long Videos (16–20m) + 10 Shorts</div>
+        <div class="pr"><s>$2,000</s>$1,600 <span>/month + gateway fee</span></div>
+        <div class="dl">12 Extended (16–20m) Edits + 10 Viral Shorts • Dedicated Senior Editor</div>
       </div>
     </div>
+    <p class="fee-note">* All rates are net USD. Applicable payment gateway transaction fees (PayPal / Wise / Stripe) are covered by the client.</p>
   </section>
   <section class="box">
     <div class="chead">
@@ -107,12 +128,15 @@ body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans
       <div class="slot">2 Slots Left</div>
     </div>
     <div class="feed" id="feed">
-      <div class="msg bot">Welcome to ApexCut Pro AI. We engineer high-retention YouTube videos &amp; viral Shorts for creators worldwide. Click any package card on the left or tell me about your channel to claim today's launch bundle discount!</div>
+      <div class="msg bot">Welcome to ApexCut Pro AI. We engineer high-retention YouTube videos &amp; viral Shorts for creators worldwide. Click any package card on the left or tell me about your channel to claim today's launch offer!</div>
     </div>
     <div class="qbar">
-      <div class="qp" onclick="qSend('What are your rates and bundle discounts?')">Full Rate Card</div>
+      <div class="qp" onclick="qSend('What are your full rates, bundles, and monthly VIP plans?')">Full Rate Card</div>
       <div class="qp" onclick="qSend('I want to book the 2 YT Videos bundle for $200')">2 YT Videos ($200)</div>
       <div class="qp" onclick="qSend('I want to book the 2 Reels bundle for $50')">2 Reels ($50)</div>
+      <div class="qp" onclick="qSend('Tell me about the $1,000/month 12 Videos plan')">12 Videos ($1k/mo)</div>
+      <div class="qp" onclick="qSend('Tell me about the $1,200/month 12 Videos + 10 Shorts plan')">12V + 10S ($1.2k/mo)</div>
+      <div class="qp" onclick="qSend('Tell me about the $1,600/month 12 Videos (16-20 min) + 10 Shorts plan')">12V (16-20m) + 10S ($1.6k/mo)</div>
     </div>
     <div class="inp">
       <input id="inp" placeholder="Tell us about your channel or project..." autocomplete="off">
