@@ -32,7 +32,8 @@ def home():
 def ask_ai(message: str = "Hello"):
     chat_history.append("Client: " + message)
     context = "\n".join(chat_history[-12:])
-    client = genai.Client(api_key=os.environ.get("GEMINI_API_KEY"))
+  key = os.environ.get("GEMINI_API_KEY", "").strip()
+    client = genai.Client(api_key=key, vertexai=True) if key.startswith("AQ.") else genai.Client(api_key=key)
     models = ["gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-3.0-flash"]
     last_err = ""
     for m in models:
